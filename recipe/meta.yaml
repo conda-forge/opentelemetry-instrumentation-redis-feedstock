@@ -1,5 +1,5 @@
 {% set name = "opentelemetry-instrumentation-redis" %}
-{% set version = "0.67b1" %}
+{% set version = "0.67b2" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/opentelemetry_instrumentation_redis-{{ version }}.tar.gz
-  sha256: f0c36d78ad34c2d49551f4121b715c8e1132ac9c6d8172e6b1bee011bc727157
+  sha256: 86f3ffebdf1a09c87ef4c20f86aa6f5cdf398f3aaf571d1cd030c7d2689b44a4
 
 build:
   noarch: python
@@ -22,8 +22,8 @@ requirements:
   run:
     - python >={{ python_min }}
     - opentelemetry-api ~=1.12
-    - opentelemetry-instrumentation ==0.67b1
-    - opentelemetry-semantic-conventions ==0.67b1
+    - opentelemetry-instrumentation ==0.67b2
+    - opentelemetry-semantic-conventions ==0.67b2
     - wrapt >=1.12.1
     # - redis-py >=2.6
     # - opentelemetry-test-utils ==0.37b0
@@ -53,6 +53,7 @@ requirements:
     # - opentelemetry-test-utils ==0.43b0
     # - opentelemetry-sdk ~=1.3
     # - opentelemetry-instrumentation-redis 
+    # - redis-py >=2.6
     # - redis-py >=2.6
     # - redis-py >=2.6
     # - redis-py >=2.6
